@@ -53,13 +53,10 @@ near the top of the script. Edit it to match your domain's real OU structure and
 group names before running against a live environment — the values checked in here
 (`contoso.local`, `OU=IT,OU=Employees,...`) are placeholders.
 
-## A note on this repo
+## Background
 
-I originally built and ran this script against a home-lab Active Directory
-environment (see my [home lab project](https://github.com/almeidaj4atwit)) and it's
-what cut onboarding from roughly 15 minutes of manual steps down to under a minute.
-The original file was lost, so what's here is a clean rewrite of the same design from
-scratch — same approach, same feature set, written fresh rather than recovered from a
-backup. It hasn't been re-run against a live domain controller since, so treat it as
-a solid reference implementation to validate in your own lab before trusting it
-against a production directory.
+Built for a home-lab Active Directory environment (see my
+[Windows Server AD + Firewall home lab](https://github.com/almeidaj4atwit/windows-server-ad-firewall-home-lab)) —
+this is what cut onboarding from roughly 15 minutes of manual steps down to under a
+minute. Validate the `$DepartmentConfig` values against your own domain before running
+it anywhere beyond a lab.
